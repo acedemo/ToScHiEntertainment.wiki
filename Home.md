@@ -1,5 +1,5 @@
 Welcome to the legendary-barnacle wiki!
 
-# Header
+# Test
 
-This is a test for the thigns
+This is a test for the things
