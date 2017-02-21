@@ -1,3 +1,3 @@
 The Developers 
 
-*https://github.com/acedemo/ToScHiEntertainment/wiki/Bradey-Anderson
+*[Bradey](https://github.com/acedemo/ToScHiEntertainment/wiki/Bradey-Anderson) 
