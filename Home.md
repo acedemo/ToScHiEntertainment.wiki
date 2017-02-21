@@ -1,5 +1,5 @@
-Welcome to the legendary-barnacle wiki!
+Welcome to the ToScHi Entertainment wiki!
 
-# Test
+# Welcome
 
-This is a test for the things
+Right now it's kind of empty around here don't you think?
